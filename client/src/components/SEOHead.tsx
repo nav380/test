@@ -18,7 +18,7 @@ export default function SEOHead() {
       "url": "https://mikevents.in",
       "description": "Leading event management company in India specializing in MICE services, conferences, exhibitions, and corporate events.",
       "foundingDate": "2019",
-      "slogan": "Together We Make Magic",
+      "slogan": "The Experience Makers Behind the Extraordinary.",
       "contactPoint": {
         "@type": "ContactPoint",
         "telephone": "+91-98765-43210",

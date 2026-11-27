@@ -36,7 +36,7 @@ const faqs = [
   },
   {
     question: "What makes MIKE Events different from other event management companies?",
-    answer: "MIKE Events stands out through our end-to-end solutions, technology-driven approach, transparent communication, and 24/7 dedicated support. With 5+ years of excellence and 500+ successful events, we combine expertise with passion to create truly magical experiences."
+    answer: "MIKE Events stands out through our end-to-end solutions, technology-driven approach, transparent communication, and 24/7 dedicated support. With 10+ years of excellence and 2573+ successful events, we combine expertise with passion to create truly magical experiences."
   },
   {
     question: "Can you manage virtual or hybrid events?",

@@ -131,7 +131,7 @@ export default function TrustSignals() {
             </h3>
             <div className="text-[#6b6b6b] space-y-4 leading-relaxed">
               <p>
-                MIKE Events is recognized as one of India's leading event management companies, certified for quality excellence and trusted by over 200+ organizations across diverse industries. Our ISO 9001:2015 certification demonstrates our commitment to maintaining the highest standards in event planning and execution.
+                MIKE Events is recognized as one of India's leading event management companies, certified for quality excellence and trusted by 445+ clients across diverse industries. Our ISO 9001:2015 certification demonstrates our commitment to maintaining the highest standards in event planning and execution.
               </p>
               <p>
                 We prioritize data security and client confidentiality, adhering to international standards including GDPR compliance. Our 98% client retention rate speaks to the quality of our service and the lasting relationships we build with every client.

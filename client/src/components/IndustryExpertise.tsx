@@ -132,7 +132,7 @@ export default function IndustryExpertise() {
             </h3>
             <div className="text-[#6b6b6b] space-y-4 leading-relaxed">
               <p>
-                As one of India's leading event management companies, MIKE Events has successfully organized over 500+ events across diverse industries. Our industry-specific expertise ensures that every event we manage meets the unique regulatory, cultural, and professional standards of your sector.
+                As one of India's leading event management companies, MIKE Events has successfully organized over 2573+ events across diverse industries. Our industry-specific expertise ensures that every event we manage meets the unique regulatory, cultural, and professional standards of your sector.
               </p>
               <p>
                 From healthcare conferences requiring CME accreditation to technology summits demanding state-of-the-art AV infrastructure, we understand the nuances that make each industry unique. Our team of specialized event planners brings deep domain knowledge, ensuring compliance, relevance, and impact.

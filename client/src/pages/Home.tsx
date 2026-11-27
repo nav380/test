@@ -134,6 +134,26 @@ export default function Home() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
+  useEffect(() => {
+    const revealItems = document.querySelectorAll<HTMLElement>(".reveal-on-scroll");
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reducedMotion || !("IntersectionObserver" in window)) {
+      revealItems.forEach((item) => item.classList.add("is-visible"));
+      return;
+    }
+    const observer = new IntersectionObserver(
+      (entries) => entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          observer.unobserve(entry.target);
+        }
+      }),
+      { threshold: 0.12, rootMargin: "0px 0px -40px 0px" },
+    );
+    revealItems.forEach((item) => observer.observe(item));
+    return () => observer.disconnect();
+  }, []);
+
   const images = [
     "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=1920&h=1080&fit=crop", // conference
     "https://images.unsplash.com/photo-1511578314322-379afb476865?w=1920&h=1080&fit=crop", // corporate event
@@ -271,12 +291,12 @@ export default function Home() {
         />
 
         <div className="container mx-auto px-4 relative z-10">
-          <div className="max-w-4xl mx-auto text-center">
+          <div className="max-w-4xl mx-auto text-center hero-copy">
             <span
               className="inline-block text-xs font-bold uppercase tracking-widest px-5 py-2 rounded-full mb-6"
               style={{ background: "rgba(162,5,4,0.85)", color: "#fff", backdropFilter: "blur(8px)" }}
             >
-              Together, We Create Magic
+              The Experience Makers Behind the Extraordinary.
             </span>
 
             <h1 className="text-white mb-6 text-4xl md:text-6xl font-bold leading-tight">
@@ -288,7 +308,8 @@ export default function Home() {
               From intimate meetings to grand conferences, we transform your vision into unforgettable
               experiences.{" "}
               <strong style={{ color: "#fca5a5" }}>10+ years of excellence</strong>,{" "}
-              <strong style={{ color: "#fca5a5" }}>2573+ successful events</strong>, and counting.
+              <strong style={{ color: "#fca5a5" }}>2573+ successful events</strong>,{" "}
+              <strong style={{ color: "#fca5a5" }}>445+ happy clients</strong>, and counting.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-14">
@@ -336,7 +357,7 @@ export default function Home() {
       {/* ══════════════════════════════════════════════════
           ABOUT  — white background
       ══════════════════════════════════════════════════ */}
-      <section id="about" className="py-20" style={{ background: C.white }}>
+      <section id="about" className="py-20 reveal-on-scroll" style={{ background: C.white }}>
         <div className="container mx-auto px-4">
           <div className="grid md:grid-cols-2 gap-14 items-center">
             <div>
@@ -402,7 +423,7 @@ export default function Home() {
       {/* ══════════════════════════════════════════════════
           STATS  — crimson background
       ══════════════════════════════════════════════════ */}
-      <section id="stats-section" className="py-20 bg-red-700 text-white relative overflow-hidden">
+      <section id="stats-section" className="py-20 bg-red-700 text-white relative overflow-hidden reveal-on-scroll">
         <div className="absolute inset-0 opacity-10">
           <div className="absolute top-0 left-0 w-96 h-96 bg-white rounded-full blur-3xl" />
           <div className="absolute bottom-0 right-0 w-96 h-96 bg-orange-900 rounded-full blur-3xl" />
@@ -472,7 +493,7 @@ export default function Home() {
       {/* ══════════════════════════════════════════════════
           WHY CHOOSE US  — white background
       ══════════════════════════════════════════════════ */}
-      <section id="why-us" className="py-20" style={{ background: C.white }}>
+      <section id="why-us" className="py-20 reveal-on-scroll" style={{ background: C.white }}>
         <div className="container mx-auto px-4">
           <div className="text-center mb-14">
             <span

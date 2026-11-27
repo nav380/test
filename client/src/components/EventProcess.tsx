@@ -149,7 +149,7 @@ export default function EventProcess() {
             </h3>
             <div className="text-[#6b6b6b] space-y-4 leading-relaxed">
               <p>
-                Planning a successful event requires meticulous attention to detail, strategic thinking, and flawless execution. At MIKE Events, our 7-step event planning process has been refined over 5+ years and 500+ successful events across India.
+                Planning a successful event requires meticulous attention to detail, strategic thinking, and flawless execution. At MIKE Events, our 7-step event planning process has been refined over 10+ years and 2573+ successful events across India.
               </p>
               <p>
                 Whether you're organizing a small corporate meeting or a large-scale international conference, our systematic approach ensures nothing is overlooked. From initial discovery and strategic planning to creative design, marketing, execution, and post-event analysis, we manage every aspect with precision.
